@@ -1,0 +1,41 @@
+.virtual-scroll-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    /* Must match GAP in TSX */
+    flex-direction: row;
+    justify-content: center;
+    padding-left: 40px;
+    padding-right: 40px;
+    background-color: #121212;
+    box-sizing: border-box;
+    align-content: flex-start;
+}
+
+.virtual-scroll-box {
+    width: 200px;
+    height: 200px;
+    /* Different color scheme to distinguish from Infinite Scroll */
+    background: linear-gradient(135deg, #f093fb, #f5576c);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    font-size: 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.virtual-scroll-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(245, 87, 108, 0.4);
+}
+
+.virtual-scroll-box:active {
+    transform: scale(0.95);
+    box-shadow: 0 8px 25px rgba(245, 87, 108, 0.4);
+}

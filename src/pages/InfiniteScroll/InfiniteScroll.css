@@ -1,0 +1,75 @@
+.infinite-scroll-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    flex-direction: row;
+    justify-content: center;
+    padding: 40px;
+    background-color: #121212;
+    /* Dark background */
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.scroll-box {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(135deg, #6e8efb, #a777e3);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    font-size: 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.scroll-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(110, 142, 251, 0.4);
+}
+
+.scroll-box:active {
+    transform: scale(0.95);
+    box-shadow: 0 8px 25px rgba(110, 142, 251, 0.4);
+}
+
+.scroll-box:nth-child(2n) {
+    background: linear-gradient(135deg, #ff9a9e, #fecfef);
+}
+
+.scroll-box:nth-child(3n) {
+    background: linear-gradient(135deg, #84fab0, #8fd3f4);
+}
+
+.scroll-box:nth-child(4n) {
+    background: linear-gradient(135deg, #fa709a, #fee140);
+}
+
+.loading-indicator {
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    color: white;
+    font-size: 1.2rem;
+    font-family: 'Inter', sans-serif;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 0.5;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.5;
+    }
+}
